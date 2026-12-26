@@ -70,7 +70,7 @@ The project followed a structured five-phase framework from raw data to final da
 ## Dashboard
 
 **Dashboard Name:** HR Churn Risk Dashboard
-**Access:** [View on Tableau Public](#) *(add link after publishing)*
+**Access:** [View on Tableau Public](#)
 
 ![HR Churn Risk Dashboard](HR%20Churn%20Risk%20Dashboard.png)
 
